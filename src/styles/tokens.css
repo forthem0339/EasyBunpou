@@ -1,0 +1,504 @@
+:root {
+  color-scheme: light dark;
+
+  --font-ui: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-jp: "Source Han Serif JP", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --font-mono: ui-monospace, "SFMono-Regular", "Cascadia Mono", Consolas, monospace;
+
+  --target-size: 32px;
+
+  /* Crisp neutral surfaces (light & deep ink-slate dark) */
+  --bg-deep-light: #f7f8f9;
+  --bg-deep-dark: #0f191d;
+  --bg-page-light: #ffffff;
+  --bg-page-dark: #131f24;
+  --bg-card-light: #ffffff;
+  --bg-card-dark: #1a2930;
+  --bg-raised-light: #f0f3f5;
+  --bg-raised-dark: #22353e;
+
+  --text-primary-light: #2b2f33;
+  --text-primary-dark: #f1f5f7;
+  --text-secondary-light: #5c6670;
+  --text-secondary-dark: #adc0ca;
+  --text-muted-light: #6e7882;
+  --text-muted-dark: #849ba7;
+
+  --border-light: #e2e6ea;
+  --border-dark: #2c414c;
+  --border-strong-light: #cfd5dc;
+  --border-strong-dark: #3b5563;
+
+  /* Duolingo tactile palette — WCAG AA >= 4.5:1 on text & buttons */
+  --duo-green-light: #2f850e;
+  --duo-green-lip-light: #216308;
+  --duo-green-text-light: #ffffff;
+  --duo-green-bar-light: #58cc02;
+  --duo-green-soft-light: rgba(88, 204, 2, 0.12);
+
+  --duo-green-dark: #58cc02;
+  --duo-green-lip-dark: #3e9600;
+  --duo-green-text-dark: #0d1c04;
+  --duo-green-bar-dark: #58cc02;
+  --duo-green-soft-dark: rgba(88, 204, 2, 0.16);
+
+  --duo-blue-light: #1677b8;
+  --duo-blue-lip-light: #0f5a8c;
+  --duo-blue-text-light: #ffffff;
+  --duo-blue-soft-light: rgba(22, 119, 184, 0.10);
+
+  --duo-blue-dark: #49c0f8;
+  --duo-blue-lip-dark: #1b8cc2;
+  --duo-blue-text-dark: #081924;
+  --duo-blue-soft-dark: rgba(73, 192, 248, 0.15);
+
+  --duo-teal-light: #0e7c7b;
+  --duo-teal-lip-light: #085c5b;
+  --duo-teal-text-light: #ffffff;
+
+  --duo-teal-dark: #2ec4b6;
+  --duo-teal-lip-dark: #1b8f84;
+  --duo-teal-text-dark: #051d1b;
+
+  --duo-amber-light: #b35c00;
+  --duo-amber-lip-light: #854300;
+  --duo-amber-text-light: #ffffff;
+  --duo-amber-soft-light: rgba(179, 92, 0, 0.10);
+
+  --duo-amber-dark: #ffaa2b;
+  --duo-amber-lip-dark: #c97d08;
+  --duo-amber-text-dark: #241400;
+  --duo-amber-soft-dark: rgba(255, 170, 43, 0.15);
+
+  --duo-red-light: #c92a2a;
+  --duo-red-lip-light: #9c1e1e;
+  --duo-red-text-light: #ffffff;
+  --duo-red-soft-light: rgba(201, 42, 42, 0.10);
+
+  --duo-red-dark: #ff5c5c;
+  --duo-red-lip-dark: #c93232;
+  --duo-red-text-dark: #240606;
+  --duo-red-soft-dark: rgba(255, 92, 92, 0.15);
+
+  /* Kuro mascot golden-yellow eye tokens */
+  --gold-light: #9e6b00;
+  --gold-lip-light: #754e00;
+  --gold-soft-light: rgba(217, 155, 0, 0.14);
+
+  --gold-dark: #ffd43b;
+  --gold-lip-dark: #c99d08;
+  --gold-soft-dark: rgba(255, 212, 59, 0.16);
+
+  --scrollbar-track-light: #f0f3f5;
+  --scrollbar-track-dark: #131f24;
+  --scrollbar-thumb-light: #b6c0c9;
+  --scrollbar-thumb-dark: #3b5563;
+
+  /* Semantic defaults (light fallback) */
+  --bg-deep: var(--bg-deep-light);
+  --bg-page: var(--bg-page-light);
+  --bg-card: var(--bg-card-light);
+  --bg-raised: var(--bg-raised-light);
+  --text-primary: var(--text-primary-light);
+  --text-secondary: var(--text-secondary-light);
+  --text-muted: var(--text-muted-light);
+  --border: var(--border-light);
+  --border-strong: var(--border-strong-light);
+
+  --accent: var(--duo-green-light);
+  --accent-lip: var(--duo-green-lip-light);
+  --accent-text: var(--duo-green-text-light);
+  --accent-bar: var(--duo-green-bar-light);
+  --accent-soft: var(--duo-green-soft-light);
+
+  --blue: var(--duo-blue-light);
+  --blue-lip: var(--duo-blue-lip-light);
+  --blue-text: var(--duo-blue-text-light);
+  --blue-soft: var(--duo-blue-soft-light);
+
+  --teal: var(--duo-teal-light);
+  --teal-lip: var(--duo-teal-lip-light);
+  --teal-text: var(--duo-teal-text-light);
+
+  --amber: var(--duo-amber-light);
+  --amber-lip: var(--duo-amber-lip-light);
+  --amber-text: var(--duo-amber-text-light);
+  --amber-soft: var(--duo-amber-soft-light);
+
+  --danger: var(--duo-red-light);
+  --danger-lip: var(--duo-red-lip-light);
+  --danger-text: var(--duo-red-text-light);
+  --danger-soft: var(--duo-red-soft-light);
+
+  --gold: var(--gold-light);
+  --gold-lip: var(--gold-lip-light);
+  --gold-soft: var(--gold-soft-light);
+
+  --scrollbar-track: var(--scrollbar-track-light);
+  --scrollbar-thumb: var(--scrollbar-thumb-light);
+
+  /* 4px spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Nested tactile radii */
+  --radius-sm: 6px;
+  --radius-control: 12px;
+  --radius-card: 16px;
+  --radius-panel: 20px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-press: 100ms;
+  --dur-fast: 150ms;
+  --dur-med: 220ms;
+  --dur-slow: 340ms;
+
+  accent-color: var(--accent);
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+@media (pointer: coarse) {
+  :root {
+    --target-size: 44px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-deep: var(--bg-deep-dark);
+    --bg-page: var(--bg-page-dark);
+    --bg-card: var(--bg-card-dark);
+    --bg-raised: var(--bg-raised-dark);
+    --text-primary: var(--text-primary-dark);
+    --text-secondary: var(--text-secondary-dark);
+    --text-muted: var(--text-muted-dark);
+    --border: var(--border-dark);
+    --border-strong: var(--border-strong-dark);
+    --accent: var(--duo-green-dark);
+    --accent-lip: var(--duo-green-lip-dark);
+    --accent-text: var(--duo-green-text-dark);
+    --accent-bar: var(--duo-green-bar-dark);
+    --accent-soft: var(--duo-green-soft-dark);
+    --blue: var(--duo-blue-dark);
+    --blue-lip: var(--duo-blue-lip-dark);
+    --blue-text: var(--duo-blue-text-dark);
+    --blue-soft: var(--duo-blue-soft-dark);
+    --teal: var(--duo-teal-dark);
+    --teal-lip: var(--duo-teal-lip-dark);
+    --teal-text: var(--duo-teal-text-dark);
+    --amber: var(--duo-amber-dark);
+    --amber-lip: var(--duo-amber-lip-dark);
+    --amber-text: var(--duo-amber-text-dark);
+    --amber-soft: var(--duo-amber-soft-dark);
+    --danger: var(--duo-red-dark);
+    --danger-lip: var(--duo-red-lip-dark);
+    --danger-text: var(--duo-red-text-dark);
+    --danger-soft: var(--duo-red-soft-dark);
+    --gold: var(--gold-dark);
+    --gold-lip: var(--gold-lip-dark);
+    --gold-soft: var(--gold-soft-dark);
+    --scrollbar-track: var(--scrollbar-track-dark);
+    --scrollbar-thumb: var(--scrollbar-thumb-dark);
+  }
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+  color-scheme: dark;
+  --bg-deep: var(--bg-deep-dark);
+  --bg-page: var(--bg-page-dark);
+  --bg-card: var(--bg-card-dark);
+  --bg-raised: var(--bg-raised-dark);
+  --text-primary: var(--text-primary-dark);
+  --text-secondary: var(--text-secondary-dark);
+  --text-muted: var(--text-muted-dark);
+  --border: var(--border-dark);
+  --border-strong: var(--border-strong-dark);
+  --accent: var(--duo-green-dark);
+  --accent-lip: var(--duo-green-lip-dark);
+  --accent-text: var(--duo-green-text-dark);
+  --accent-bar: var(--duo-green-bar-dark);
+  --accent-soft: var(--duo-green-soft-dark);
+  --blue: var(--duo-blue-dark);
+  --blue-lip: var(--duo-blue-lip-dark);
+  --blue-text: var(--duo-blue-text-dark);
+  --blue-soft: var(--duo-blue-soft-dark);
+  --teal: var(--duo-teal-dark);
+  --teal-lip: var(--duo-teal-lip-dark);
+  --teal-text: var(--duo-teal-text-dark);
+  --amber: var(--duo-amber-dark);
+  --amber-lip: var(--duo-amber-lip-dark);
+  --amber-text: var(--duo-amber-text-dark);
+  --amber-soft: var(--duo-amber-soft-dark);
+  --danger: var(--duo-red-dark);
+  --danger-lip: var(--duo-red-lip-dark);
+  --danger-text: var(--duo-red-text-dark);
+  --danger-soft: var(--duo-red-soft-dark);
+  --gold: var(--gold-dark);
+  --gold-lip: var(--gold-lip-dark);
+  --gold-soft: var(--gold-soft-dark);
+  --scrollbar-track: var(--scrollbar-track-dark);
+  --scrollbar-thumb: var(--scrollbar-thumb-dark);
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+  --bg-deep: var(--bg-deep-light);
+  --bg-page: var(--bg-page-light);
+  --bg-card: var(--bg-card-light);
+  --bg-raised: var(--bg-raised-light);
+  --text-primary: var(--text-primary-light);
+  --text-secondary: var(--text-secondary-light);
+  --text-muted: var(--text-muted-light);
+  --border: var(--border-light);
+  --border-strong: var(--border-strong-light);
+  --accent: var(--duo-green-light);
+  --accent-lip: var(--duo-green-lip-light);
+  --accent-text: var(--duo-green-text-light);
+  --accent-bar: var(--duo-green-bar-light);
+  --accent-soft: var(--duo-green-soft-light);
+  --blue: var(--duo-blue-light);
+  --blue-lip: var(--duo-blue-lip-light);
+  --blue-text: var(--duo-blue-text-light);
+  --blue-soft: var(--duo-blue-soft-light);
+  --teal: var(--duo-teal-light);
+  --teal-lip: var(--duo-teal-lip-light);
+  --teal-text: var(--duo-teal-text-light);
+  --amber: var(--duo-amber-light);
+  --amber-lip: var(--duo-amber-lip-light);
+  --amber-text: var(--duo-amber-text-light);
+  --amber-soft: var(--duo-amber-soft-light);
+  --danger: var(--duo-red-light);
+  --danger-lip: var(--duo-red-lip-light);
+  --danger-text: var(--duo-red-text-light);
+  --danger-soft: var(--duo-red-soft-light);
+  --gold: var(--gold-light);
+  --gold-lip: var(--gold-lip-light);
+  --gold-soft: var(--gold-soft-light);
+  --scrollbar-track: var(--scrollbar-track-light);
+  --scrollbar-thumb: var(--scrollbar-thumb-light);
+}
+
+@supports (color: light-dark(white, black)) {
+  :root {
+    --bg-deep: light-dark(var(--bg-deep-light), var(--bg-deep-dark));
+    --bg-page: light-dark(var(--bg-page-light), var(--bg-page-dark));
+    --bg-card: light-dark(var(--bg-card-light), var(--bg-card-dark));
+    --bg-raised: light-dark(var(--bg-raised-light), var(--bg-raised-dark));
+    --text-primary: light-dark(var(--text-primary-light), var(--text-primary-dark));
+    --text-secondary: light-dark(var(--text-secondary-light), var(--text-secondary-dark));
+    --text-muted: light-dark(var(--text-muted-light), var(--text-muted-dark));
+    --border: light-dark(var(--border-light), var(--border-dark));
+    --border-strong: light-dark(var(--border-strong-light), var(--border-strong-dark));
+    --accent: light-dark(var(--duo-green-light), var(--duo-green-dark));
+    --accent-lip: light-dark(var(--duo-green-lip-light), var(--duo-green-lip-dark));
+    --accent-text: light-dark(var(--duo-green-text-light), var(--duo-green-text-dark));
+    --accent-bar: light-dark(var(--duo-green-bar-light), var(--duo-green-bar-dark));
+    --accent-soft: light-dark(var(--duo-green-soft-light), var(--duo-green-soft-dark));
+    --blue: light-dark(var(--duo-blue-light), var(--duo-blue-dark));
+    --blue-lip: light-dark(var(--duo-blue-lip-light), var(--duo-blue-lip-dark));
+    --blue-text: light-dark(var(--duo-blue-text-light), var(--duo-blue-text-dark));
+    --blue-soft: light-dark(var(--duo-blue-soft-light), var(--duo-blue-soft-dark));
+    --teal: light-dark(var(--duo-teal-light), var(--duo-teal-dark));
+    --teal-lip: light-dark(var(--duo-teal-lip-light), var(--duo-teal-lip-dark));
+    --teal-text: light-dark(var(--duo-teal-text-light), var(--duo-teal-text-dark));
+    --amber: light-dark(var(--duo-amber-light), var(--duo-amber-dark));
+    --amber-lip: light-dark(var(--duo-amber-lip-light), var(--duo-amber-lip-dark));
+    --amber-text: light-dark(var(--duo-amber-text-light), var(--duo-amber-text-dark));
+    --amber-soft: light-dark(var(--duo-amber-soft-light), var(--duo-amber-soft-dark));
+    --danger: light-dark(var(--duo-red-light), var(--duo-red-dark));
+    --danger-lip: light-dark(var(--duo-red-lip-light), var(--duo-red-lip-dark));
+    --danger-text: light-dark(var(--duo-red-text-light), var(--duo-red-text-dark));
+    --danger-soft: light-dark(var(--duo-red-soft-light), var(--duo-red-soft-dark));
+    --gold: light-dark(var(--gold-light), var(--gold-dark));
+    --gold-lip: light-dark(var(--gold-lip-light), var(--gold-lip-dark));
+    --gold-soft: light-dark(var(--gold-soft-light), var(--gold-soft-dark));
+    --scrollbar-track: light-dark(var(--scrollbar-track-light), var(--scrollbar-track-dark));
+    --scrollbar-thumb: light-dark(var(--scrollbar-thumb-light), var(--scrollbar-thumb-dark));
+  }
+}
+
+@supports not (scrollbar-color: auto) {
+  * {
+    scrollbar-width: auto;
+  }
+  *::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  *::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+  }
+  *::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+  scroll-padding-bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  overscroll-behavior: none;
+  touch-action: pan-x pan-y;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-ui);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  overflow-wrap: break-word;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  -webkit-touch-callout: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#root {
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+input,
+textarea,
+.note-textarea,
+.jp-sentence,
+.meaning-lead,
+.formula-lines,
+.nuance-list {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+img,
+video {
+  max-inline-size: 100%;
+  block-size: auto;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  text-wrap: balance;
+}
+
+h4,
+p,
+ol,
+ul {
+  margin: 0;
+}
+
+p,
+li {
+  text-wrap: pretty;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:where(button, select, input:not([type="checkbox"], [type="radio"]), label:has(input[type="checkbox"])) {
+  min-block-size: var(--target-size);
+}
+
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+/* Signature bunpou highlight underline */
+.bunpou-mark {
+  text-decoration: underline;
+  text-decoration-color: var(--danger);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+  text-decoration-skip-ink: none;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.jp {
+  font-family: var(--font-jp);
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+/* Native modal dialog rules */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgba(15, 25, 29, 0.56);
+}
+
+/* Native styled <progress> bar (modern-web-guidance: progress) */
+progress.duo-progress {
+  appearance: none;
+  border: 0 solid;
+  overflow: clip;
+  display: block;
+  inline-size: 100%;
+  block-size: 14px;
+  border-radius: 1e5px;
+  background: var(--bg-raised);
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+progress.duo-progress::-webkit-progress-bar {
+  background: transparent;
+}
+
+progress.duo-progress::-webkit-progress-value {
+  background: var(--progress-fill, var(--accent-bar));
+  border-radius: 1e5px;
+  box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.28);
+  transition: inline-size 320ms var(--ease);
+}
+
+progress.duo-progress::-moz-progress-bar {
+  background: var(--progress-fill, var(--accent-bar));
+  border-radius: 1e5px;
+  box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.28);
+  transition: inline-size 320ms var(--ease);
+}

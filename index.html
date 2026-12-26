@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#131f24" />
+    <meta
+      name="description"
+      content="Aplikasi belajar tata bahasa (Bunpou) Jepang JLPT N5–N1 interaktif dengan adegan anime, audio, Flashcard SRS, Mind Map Pembeda, dan latihan konjugasi kata kerja."
+    />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <style>
+      @font-face {
+        font-family: "Source Han Serif JP";
+        src: url("./fonts/_SourceHanSerifJP-Medium.otf") format("opentype");
+        font-weight: 400 700;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Inter";
+        src: url("./fonts/_Inter-Regular.ttf") format("truetype");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Inter";
+        src: url("./fonts/_Inter-Medium.ttf") format("truetype");
+        font-weight: 500;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Inter";
+        src: url("./fonts/_Inter-SemiBold.ttf") format("truetype");
+        font-weight: 600;
+        font-style: normal;
+        font-display: swap;
+      }
+    </style>
+    <script>
+      try {
+        var saved = localStorage.getItem('easybunpou-color-scheme');
+        if (saved === 'light' || saved === 'dark') {
+          document.querySelector('meta[name="color-scheme"]').content = saved;
+        }
+      } catch (e) {}
+    </script>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='2' y='2' width='60' height='60' rx='16' fill='%23FFFFFF' stroke='%23D8DEE4' stroke-width='2'/%3E%3Cpath d='M15 28L12 10L26 19Z' fill='%230B0F13'/%3E%3Cpath d='M49 28L52 10L38 19Z' fill='%230B0F13'/%3E%3Cellipse cx='32' cy='36' rx='20' ry='17' fill='%230B0F13'/%3E%3Cpath d='M16.5 33.8C18.5 29.3 24.8 29.4 27 33.8C25.2 38.2 18.8 38.3 16.5 33.8Z' fill='%23FFD43B'/%3E%3Cpath d='M47.5 33.8C45.5 29.3 39.2 29.4 37 33.8C38.8 38.2 45.2 38.3 47.5 33.8Z' fill='%23FFD43B'/%3E%3Cellipse cx='22.1' cy='33.8' rx='1.6' ry='3.1' fill='%230B0F13'/%3E%3Cellipse cx='41.9' cy='33.8' rx='1.6' ry='3.1' fill='%230B0F13'/%3E%3Ccircle cx='32' cy='53' r='2.8' fill='%23FFD43B'/%3E%3C/svg%3E"
+    />
+    <title>EasyBunpou — Belajar Bunpou JLPT N5–N1</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

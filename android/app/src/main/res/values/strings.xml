@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">EasyBunpou</string>
+    <string name="title_activity_main">EasyBunpou</string>
+    <string name="package_name">com.easybunpou.app</string>
+    <string name="custom_url_scheme">com.easybunpou.app</string>
+</resources>
