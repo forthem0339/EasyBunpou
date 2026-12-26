@@ -1,0 +1,2054 @@
+{
+  "summary": {
+    "soumatomeOriginal": 128,
+    "moriOriginal": 109,
+    "mergedGroups": 42,
+    "moriAbsorbed": 48,
+    "soumatomeOnly": 86,
+    "moriOnly": 61,
+    "unifiedTotal": 189
+  },
+  "merged": [
+    {
+      "id": "n3-sou-003",
+      "grammar": "〜ないと",
+      "umbrella": false,
+      "soumatomeNid": 1794070199328,
+      "soumatomeTitle": "〜ないと",
+      "lokasi": "第一週・二日目",
+      "moriEntries": [
+        {
+          "nid": 1794472824661,
+          "moriIdx": 89,
+          "title": "〜なくちゃ",
+          "meaningPlain": "Harus… (santai) — keharusan dalam percakapan sehari-hari"
+        }
+      ],
+      "sceneCount": 9,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-007",
+      "grammar": "〜みたい",
+      "umbrella": false,
+      "soumatomeNid": 1794071011851,
+      "soumatomeTitle": "〜みたい",
+      "lokasi": "第一週・三日目",
+      "moriEntries": [
+        {
+          "nid": 1794472561461,
+          "moriIdx": 63,
+          "title": "〜みたい",
+          "meaningPlain": "Seperti… / sepertinya… — kemiripan atau dugaan (santai)"
+        }
+      ],
+      "sceneCount": 9,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-011",
+      "grammar": "〜ように",
+      "senseTag": "Tujuan",
+      "umbrella": false,
+      "soumatomeNid": 1794071641457,
+      "soumatomeTitle": "〜ように",
+      "lokasi": "第一週・四日目",
+      "moriEntries": [
+        {
+          "nid": 1794472739486,
+          "moriIdx": 81,
+          "title": "〜ように①",
+          "meaningPlain": "Agar / supaya… — tujuan atau harapan (hasil yang tak sepenuhnya dikendalikan)"
+        }
+      ],
+      "sceneCount": 7,
+      "exampleCount": 7
+    },
+    {
+      "id": "n3-sou-013",
+      "grammar": "〜ように",
+      "senseTag": "Instruksi",
+      "umbrella": false,
+      "soumatomeNid": 1794071702614,
+      "soumatomeTitle": "〜ように",
+      "lokasi": "第一週・五日目",
+      "moriEntries": [
+        {
+          "nid": 1794472854712,
+          "moriIdx": 92,
+          "title": "〜ように②",
+          "meaningPlain": "Harap… / supaya… (instruksi) — perintah halus / tidak langsung"
+        }
+      ],
+      "sceneCount": 10,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-014",
+      "grammar": "〜ますように",
+      "senseTag": "Harapan",
+      "umbrella": false,
+      "soumatomeNid": 1794071686653,
+      "soumatomeTitle": "〜ますように",
+      "lokasi": "第一週・五日目",
+      "moriEntries": [
+        {
+          "nid": 1794472048137,
+          "moriIdx": 10,
+          "title": "〜ように（願望）",
+          "meaningPlain": "Semoga… — harapan / doa untuk hal di luar kendali"
+        }
+      ],
+      "sceneCount": 7,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-016",
+      "grammar": "〜ようとする",
+      "umbrella": false,
+      "soumatomeNid": 1794071745478,
+      "soumatomeTitle": "〜ようとする",
+      "lokasi": "第一週・六日目",
+      "moriEntries": [
+        {
+          "nid": 1794472525534,
+          "moriIdx": 59,
+          "title": "〜ようとする",
+          "meaningPlain": "Hendak / baru mau… — niat atau usaha tepat sebelum aksi terjadi"
+        }
+      ],
+      "sceneCount": 9,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-023",
+      "grammar": "〜に関する",
+      "umbrella": false,
+      "soumatomeNid": 1794072568893,
+      "soumatomeTitle": "〜に関する",
+      "lokasi": "第二週・二日目",
+      "moriEntries": [
+        {
+          "nid": 1794472278886,
+          "moriIdx": 35,
+          "title": "〜に関して",
+          "meaningPlain": "Mengenai / berkaitan dengan… — topik dalam konteks formal atau akademik"
+        }
+      ],
+      "sceneCount": 7,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-024",
+      "grammar": "〜によって",
+      "umbrella": true,
+      "soumatomeNid": 1794072550297,
+      "soumatomeTitle": "〜によって",
+      "lokasi": "第二週・二日目",
+      "moriEntries": [
+        {
+          "nid": 1794471450637,
+          "moriIdx": 8,
+          "title": "〜によって①",
+          "meaningPlain": "Karena / akibat… — sebab suatu kejadian atau perubahan (formal, objektif)"
+        },
+        {
+          "nid": 1794472731937,
+          "moriIdx": 80,
+          "title": "〜によって②",
+          "meaningPlain": "Tergantung (pada)… — hasil berbeda-beda menurut orang, tempat, waktu"
+        },
+        {
+          "nid": 1794472784513,
+          "moriIdx": 85,
+          "title": "〜によって（手段）",
+          "meaningPlain": "Dengan / melalui… — cara, metode, atau sarana (formal)"
+        }
+      ],
+      "sceneCount": 18,
+      "exampleCount": 14
+    },
+    {
+      "id": "n3-sou-025",
+      "grammar": "〜について",
+      "umbrella": false,
+      "soumatomeNid": 1794072529946,
+      "soumatomeTitle": "〜について",
+      "lokasi": "第二週・二日目",
+      "moriEntries": [
+        {
+          "nid": 1794472272712,
+          "moriIdx": 34,
+          "title": "〜について",
+          "meaningPlain": "Tentang / mengenai… — topik pembicaraan atau pemikiran"
+        }
+      ],
+      "sceneCount": 8,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-039",
+      "grammar": "〜ずに",
+      "umbrella": false,
+      "soumatomeNid": 1794072347557,
+      "soumatomeTitle": "〜ずに",
+      "lokasi": "第三週・一日目",
+      "moriEntries": [
+        {
+          "nid": 1794472350236,
+          "moriIdx": 42,
+          "title": "〜ずに",
+          "meaningPlain": "Tanpa… — versi formal/tulisan dari 〜ないで"
+        }
+      ],
+      "sceneCount": 9,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-042",
+      "grammar": "〜としたら",
+      "umbrella": false,
+      "soumatomeNid": 1794072485206,
+      "soumatomeTitle": "〜としたら",
+      "lokasi": "第三週・二日目",
+      "moriEntries": [
+        {
+          "nid": 1794472707163,
+          "moriIdx": 78,
+          "title": "〜としたら",
+          "meaningPlain": "Seandainya… / kalau (memang)… — andaian / hipotesis"
+        }
+      ],
+      "sceneCount": 9,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-043",
+      "grammar": "〜として",
+      "umbrella": false,
+      "soumatomeNid": 1794072501181,
+      "soumatomeTitle": "〜として",
+      "lokasi": "第三週・二日目",
+      "moriEntries": [
+        {
+          "nid": 1794472210563,
+          "moriIdx": 27,
+          "title": "〜として",
+          "meaningPlain": "Sebagai… — peran, status, kapasitas"
+        }
+      ],
+      "sceneCount": 6,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-046",
+      "grammar": "〜はずだ",
+      "umbrella": false,
+      "soumatomeNid": 1794072750898,
+      "soumatomeTitle": "〜はずだ",
+      "lokasi": "第三週・三日目",
+      "moriEntries": [
+        {
+          "nid": 1794472412610,
+          "moriIdx": 48,
+          "title": "〜はずだ",
+          "meaningPlain": "Seharusnya… / mestinya… — keyakinan logis berdasarkan alasan atau fakta"
+        }
+      ],
+      "sceneCount": 7,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-048",
+      "grammar": "〜べきだ",
+      "umbrella": false,
+      "soumatomeNid": 1794072768881,
+      "soumatomeTitle": "〜べきだ",
+      "lokasi": "第三週・三日目",
+      "moriEntries": [
+        {
+          "nid": 1794472841211,
+          "moriIdx": 91,
+          "title": "〜べきだ",
+          "meaningPlain": "Seharusnya… — kewajiban moral/logis atau prinsip"
+        }
+      ],
+      "sceneCount": 8,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-050",
+      "grammar": "〜たびに",
+      "umbrella": false,
+      "soumatomeNid": 1794073013510,
+      "soumatomeTitle": "〜たびに",
+      "lokasi": "第三週・四日目",
+      "moriEntries": [
+        {
+          "nid": 1794472628511,
+          "moriIdx": 70,
+          "title": "〜たびに",
+          "meaningPlain": "Setiap kali… — tiap kali A terjadi, B selalu ikut terjadi"
+        }
+      ],
+      "sceneCount": 7,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-054",
+      "grammar": "〜とおり",
+      "umbrella": false,
+      "soumatomeNid": 1794073392655,
+      "soumatomeTitle": "〜とおり",
+      "lokasi": "第三週・五日目",
+      "moriEntries": [
+        {
+          "nid": 1794472249861,
+          "moriIdx": 31,
+          "title": "〜とおり（に）",
+          "meaningPlain": "Sesuai dengan… / persis seperti… — mengikuti instruksi, rencana, atau perkiraan"
+        }
+      ],
+      "sceneCount": 9,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-056",
+      "grammar": "〜まま",
+      "umbrella": false,
+      "soumatomeNid": 1794073446795,
+      "soumatomeTitle": "〜まま",
+      "lokasi": "第三週・五日目",
+      "moriEntries": [
+        {
+          "nid": 1794471459362,
+          "moriIdx": 9,
+          "title": "〜まま",
+          "meaningPlain": "Dengan tetap… / dibiarkan… — keadaan tidak berubah dari kondisi awal"
+        }
+      ],
+      "sceneCount": 8,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-058",
+      "grammar": "〜てほしい",
+      "umbrella": false,
+      "soumatomeNid": 1794073647132,
+      "soumatomeTitle": "〜てほしい",
+      "lokasi": "第三週・六日目",
+      "moriEntries": [
+        {
+          "nid": 1794472988287,
+          "moriIdx": 106,
+          "title": "〜てほしい",
+          "meaningPlain": "Aku ingin (kamu/dia)… — harapan/permintaan agar orang lain melakukan sesuatu"
+        }
+      ],
+      "sceneCount": 8,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-059",
+      "grammar": "〜がる",
+      "umbrella": false,
+      "soumatomeNid": 1794073621105,
+      "soumatomeTitle": "〜がる",
+      "lokasi": "第三週・六日目",
+      "moriEntries": [
+        {
+          "nid": 1794472516010,
+          "moriIdx": 58,
+          "title": "〜がる",
+          "meaningPlain": "(Dia) tampak… / menunjukkan rasa… — perasaan orang lain yang terlihat dari sikapnya"
+        }
+      ],
+      "sceneCount": 10,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-062",
+      "grammar": "〜なんか",
+      "umbrella": true,
+      "soumatomeNid": 1794072367528,
+      "soumatomeTitle": "〜なんか",
+      "lokasi": "第四週・一日目",
+      "moriEntries": [
+        {
+          "nid": 1794472862180,
+          "moriIdx": 93,
+          "title": "〜なんか①",
+          "meaningPlain": "…gitu / misalnya… — menyebut contoh secara santai (bisa juga mengecilkan)"
+        },
+        {
+          "nid": 1794472995583,
+          "moriIdx": 107,
+          "title": "〜なんか②／〜なんて",
+          "meaningPlain": "…kayak (itu/aku) — merendahkan / mengecilkan diri sendiri atau sesuatu"
+        }
+      ],
+      "sceneCount": 11,
+      "exampleCount": 11
+    },
+    {
+      "id": "n3-sou-063",
+      "grammar": "〜にとって",
+      "umbrella": false,
+      "soumatomeNid": 1794072384548,
+      "soumatomeTitle": "〜にとって",
+      "lokasi": "第四週・一日目",
+      "moriEntries": [
+        {
+          "nid": 1794472219413,
+          "moriIdx": 28,
+          "title": "〜にとって",
+          "meaningPlain": "Bagi… — penilaian dari sudut pandang seseorang"
+        }
+      ],
+      "sceneCount": 9,
+      "exampleCount": 7
+    },
+    {
+      "id": "n3-sou-065",
+      "grammar": "〜かわりに",
+      "umbrella": true,
+      "soumatomeNid": 1794072538105,
+      "soumatomeTitle": "〜かわりに",
+      "lokasi": "第四週・二日目",
+      "moriEntries": [
+        {
+          "nid": 1794472308286,
+          "moriIdx": 38,
+          "title": "〜かわりに①",
+          "meaningPlain": "Sebagai gantinya… / tapi sebagai imbalannya… — penggantian / kompensasi"
+        },
+        {
+          "nid": 1794472916561,
+          "moriIdx": 98,
+          "title": "〜かわりに②",
+          "meaningPlain": "Sebagai ganti… / menggantikan… — substitusi atau pertukaran timbal balik"
+        }
+      ],
+      "sceneCount": 13,
+      "exampleCount": 11
+    },
+    {
+      "id": "n3-sou-066",
+      "grammar": "〜おかげで",
+      "umbrella": false,
+      "soumatomeNid": 1794072520852,
+      "soumatomeTitle": "〜おかげで",
+      "lokasi": "第四週・二日目",
+      "moriEntries": [
+        {
+          "nid": 1794471373712,
+          "moriIdx": 1,
+          "title": "〜おかげで",
+          "meaningPlain": "Berkat… — penyebab hasil positif, dengan rasa syukur"
+        }
+      ],
+      "sceneCount": 8,
+      "exampleCount": 9
+    },
+    {
+      "id": "n3-sou-067",
+      "grammar": "〜せいで",
+      "umbrella": false,
+      "soumatomeNid": 1794072556029,
+      "soumatomeTitle": "〜せいで",
+      "lokasi": "第四週・二日目",
+      "moriEntries": [
+        {
+          "nid": 1794471364964,
+          "moriIdx": 0,
+          "title": "〜せいで",
+          "meaningPlain": "Gara-gara… / karena… — penyebab hasil negatif (menyalahkan, menyesal)"
+        }
+      ],
+      "sceneCount": 10,
+      "exampleCount": 9
+    },
+    {
+      "id": "n3-sou-068",
+      "grammar": "〜ば〜ほど",
+      "umbrella": false,
+      "soumatomeNid": 1794072749908,
+      "soumatomeTitle": "〜ば〜ほど",
+      "lokasi": "第四週・三日目",
+      "moriEntries": [
+        {
+          "nid": 1794472190360,
+          "moriIdx": 24,
+          "title": "〜ば〜ほど",
+          "meaningPlain": "Semakin… semakin… — korelasi progresif (A naik → B ikut naik)"
+        }
+      ],
+      "sceneCount": 9,
+      "exampleCount": 9
+    },
+    {
+      "id": "n3-sou-069",
+      "grammar": "〜ほど〜はない",
+      "umbrella": true,
+      "soumatomeNid": 1794072731734,
+      "soumatomeTitle": "〜ほど〜はない",
+      "lokasi": "第四週・三日目",
+      "moriEntries": [
+        {
+          "nid": 1794472452235,
+          "moriIdx": 52,
+          "title": "〜ほど〜はない",
+          "meaningPlain": "Tidak ada yang lebih… daripada X — superlatif terkuat"
+        },
+        {
+          "nid": 1794472430735,
+          "moriIdx": 50,
+          "title": "〜くらい〜はない",
+          "meaningPlain": "Tidak ada yang se-… X — superlatif: X-lah yang paling…"
+        }
+      ],
+      "sceneCount": 7,
+      "exampleCount": 11
+    },
+    {
+      "id": "n3-sou-070",
+      "grammar": "〜くらい",
+      "umbrella": false,
+      "soumatomeNid": 1794072716410,
+      "soumatomeTitle": "〜くらい",
+      "lokasi": "第四週・三日目",
+      "moriEntries": [
+        {
+          "nid": 1794472370486,
+          "moriIdx": 44,
+          "title": "〜くらい",
+          "meaningPlain": "Sampai-sampai… / kira-kira… — tingkat (ekstrem), perkiraan, atau luapan emosi"
+        }
+      ],
+      "sceneCount": 9,
+      "exampleCount": 9
+    },
+    {
+      "id": "n3-sou-071",
+      "grammar": "〜ほど",
+      "umbrella": false,
+      "soumatomeNid": 1794072770107,
+      "soumatomeTitle": "〜ほど",
+      "lokasi": "第四週・三日目",
+      "moriEntries": [
+        {
+          "nid": 1794472381741,
+          "moriIdx": 45,
+          "title": "〜ほど",
+          "meaningPlain": "Sampai (tingkat)… — intensitas sangat tinggi, nyaris berlebihan"
+        }
+      ],
+      "sceneCount": 10,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-074",
+      "grammar": "〜ことはない",
+      "umbrella": false,
+      "soumatomeNid": 1794072897066,
+      "soumatomeTitle": "〜ことはない",
+      "lokasi": "第四週・四日目",
+      "moriEntries": [
+        {
+          "nid": 1794472834061,
+          "moriIdx": 90,
+          "title": "〜ことはない",
+          "meaningPlain": "Tidak perlu… / tidak usah… — menenangkan atau menasihati dengan lembut"
+        }
+      ],
+      "sceneCount": 9,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-075",
+      "grammar": "〜ということだ",
+      "umbrella": false,
+      "soumatomeNid": 1794072917304,
+      "soumatomeTitle": "〜ということだ",
+      "lokasi": "第四週・四日目",
+      "moriEntries": [
+        {
+          "nid": 1794472935038,
+          "moriIdx": 100,
+          "title": "〜ということだ",
+          "meaningPlain": "Katanya… / dilaporkan bahwa… — info dari sumber lain (formal)"
+        }
+      ],
+      "sceneCount": 10,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-077",
+      "grammar": "〜るしかない",
+      "umbrella": false,
+      "soumatomeNid": 1794073054081,
+      "soumatomeTitle": "〜るしかない",
+      "lokasi": "第四週・五日目",
+      "moriEntries": [
+        {
+          "nid": 1794472759086,
+          "moriIdx": 83,
+          "title": "〜しかない",
+          "meaningPlain": "Tidak ada pilihan selain… / terpaksa harus… — satu-satunya jalan"
+        }
+      ],
+      "sceneCount": 6,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-084",
+      "grammar": "〜に対して",
+      "umbrella": true,
+      "soumatomeNid": 1794072402253,
+      "soumatomeTitle": "〜に対して",
+      "lokasi": "第五週・一日目",
+      "moriEntries": [
+        {
+          "nid": 1794472266537,
+          "moriIdx": 33,
+          "title": "〜に対して",
+          "meaningPlain": "Terhadap / kepada… — arah sikap, perasaan, atau tindakan ke suatu target"
+        },
+        {
+          "nid": 1794472485036,
+          "moriIdx": 55,
+          "title": "〜のに対して②",
+          "meaningPlain": "Sedangkan… / berbeda dengan… — kontras dua hal secara objektif"
+        }
+      ],
+      "sceneCount": 9,
+      "exampleCount": 11
+    },
+    {
+      "id": "n3-sou-086",
+      "grammar": "〜に比べて",
+      "umbrella": false,
+      "soumatomeNid": 1794072420399,
+      "soumatomeTitle": "〜に比べて",
+      "lokasi": "第五週・一日目",
+      "moriEntries": [
+        {
+          "nid": 1794472504562,
+          "moriIdx": 57,
+          "title": "〜に比べて",
+          "meaningPlain": "Dibandingkan (dengan)… — membandingkan dua hal untuk melihat perbedaan"
+        }
+      ],
+      "sceneCount": 7,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-090",
+      "grammar": "〜切る・〜切れる",
+      "umbrella": false,
+      "soumatomeNid": 1794072716758,
+      "soumatomeTitle": "〜切る・〜切れる",
+      "lokasi": "第五週・二日目",
+      "moriEntries": [
+        {
+          "nid": 1794472945037,
+          "moriIdx": 101,
+          "title": "〜きる",
+          "meaningPlain": "…sampai habis / …sepenuhnya — tindakan dilakukan tuntas"
+        }
+      ],
+      "sceneCount": 10,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-096",
+      "grammar": "〜Ｎまで",
+      "umbrella": false,
+      "soumatomeNid": 1794073040799,
+      "soumatomeTitle": "〜Ｎまで",
+      "lokasi": "第五週・四日目",
+      "moriEntries": [
+        {
+          "nid": 1794472440956,
+          "moriIdx": 51,
+          "title": "〜まで（強調）",
+          "meaningPlain": "Bahkan… / sampai-sampai… juga — mencakup hal ekstra / tak terduga"
+        }
+      ],
+      "sceneCount": 8,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-101",
+      "grammar": "たとえ〜ても",
+      "umbrella": false,
+      "soumatomeNid": 1794073426664,
+      "soumatomeTitle": "たとえ〜ても",
+      "lokasi": "第五週・五日目",
+      "moriEntries": [
+        {
+          "nid": 1794472674963,
+          "moriIdx": 75,
+          "title": "たとえ〜ても",
+          "meaningPlain": "Sekalipun… / walaupun… (tetap) — hasil tidak berubah meski ada kondisi berlawanan"
+        }
+      ],
+      "sceneCount": 7,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-110",
+      "grammar": "〜ことにする",
+      "umbrella": false,
+      "soumatomeNid": 1794072565752,
+      "soumatomeTitle": "〜ことにする",
+      "lokasi": "第六週・二日目",
+      "moriEntries": [
+        {
+          "nid": 1794472686439,
+          "moriIdx": 76,
+          "title": "〜ことにする",
+          "meaningPlain": "Memutuskan untuk… — keputusan pribadi pembicara"
+        }
+      ],
+      "sceneCount": 8,
+      "exampleCount": 7
+    },
+    {
+      "id": "n3-sou-112",
+      "grammar": "〜ことになる",
+      "umbrella": false,
+      "soumatomeNid": 1794072587006,
+      "soumatomeTitle": "〜ことになる",
+      "lokasi": "第六週・二日目",
+      "moriEntries": [
+        {
+          "nid": 1794472815912,
+          "moriIdx": 88,
+          "title": "〜ことになっている",
+          "meaningPlain": "Sudah ditetapkan bahwa… / aturannya… — aturan, jadwal, atau kesepakatan yang berlaku"
+        }
+      ],
+      "sceneCount": 9,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-116",
+      "grammar": "〜うちに",
+      "umbrella": false,
+      "soumatomeNid": 1794072797035,
+      "soumatomeTitle": "〜うちに",
+      "lokasi": "第六週・三日目",
+      "moriEntries": [
+        {
+          "nid": 1794472668686,
+          "moriIdx": 74,
+          "title": "〜うちに",
+          "meaningPlain": "Selagi… / sebelum (keadaan berubah)… — memanfaatkan kesempatan yang terbatas"
+        }
+      ],
+      "sceneCount": 9,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-119",
+      "grammar": "〜わけがない",
+      "umbrella": false,
+      "soumatomeNid": 1794072965668,
+      "soumatomeTitle": "〜わけがない",
+      "lokasi": "第六週・四日目",
+      "moriEntries": [
+        {
+          "nid": 1794472361061,
+          "moriIdx": 43,
+          "title": "〜はずがない／〜わけがない",
+          "meaningPlain": "Tidak mungkin… / mustahil… — keyakinan kuat bahwa sesuatu tidak terjadi"
+        }
+      ],
+      "sceneCount": 9,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-120",
+      "grammar": "〜わけだ",
+      "umbrella": false,
+      "soumatomeNid": 1794072987639,
+      "soumatomeTitle": "〜わけだ",
+      "lokasi": "第六週・四日目",
+      "moriEntries": [
+        {
+          "nid": 1794471431811,
+          "moriIdx": 6,
+          "title": "〜わけだ",
+          "meaningPlain": "Pantas saja… / jadi (artinya)… — kesimpulan logis dari info yang sudah diketahui"
+        }
+      ],
+      "sceneCount": 10,
+      "exampleCount": 8
+    },
+    {
+      "id": "n3-sou-121",
+      "grammar": "〜わけではない",
+      "umbrella": false,
+      "soumatomeNid": 1794073007253,
+      "soumatomeTitle": "〜わけではない",
+      "lokasi": "第六週・四日目",
+      "moriEntries": [
+        {
+          "nid": 1794472289411,
+          "moriIdx": 36,
+          "title": "〜わけではない",
+          "meaningPlain": "Bukan berarti… / tidak sepenuhnya… — penyangkalan halus (sebagian)"
+        }
+      ],
+      "sceneCount": 10,
+      "exampleCount": 8
+    }
+  ],
+  "soumatomeOnly": [
+    {
+      "id": "n3-sou-001",
+      "grammar": "使役形",
+      "lokasi": "第一週・一日目",
+      "meaningPlain": "Menyuruh / membuat seseorang melakukan · Mengizinkan · 〜させてください = Tolong izinkan saya…",
+      "sceneCount": 2,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-002",
+      "grammar": "受け身形",
+      "lokasi": "第一週・一日目",
+      "meaningPlain": "Di-… / dikenai … oleh seseorang · 迷惑の受け身 = \"kena…\" (merasa dirugikan)",
+      "sceneCount": 4,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-004",
+      "grammar": "〜とく",
+      "lokasi": "第一週・二日目",
+      "meaningPlain": "(Melakukan) … dulu sebagai persiapan · Biarin aja… — bentuk kasual 〜ておく",
+      "sceneCount": 3,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-005",
+      "grammar": "〜ちゃう",
+      "lokasi": "第一週・二日目",
+      "meaningPlain": "Terlanjur… · Sampai tuntas… · Jadi (tanpa sadar)… — bentuk kasual 〜てしまう",
+      "sceneCount": 4,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-006",
+      "grammar": "〜っぽい",
+      "lokasi": "第一週・三日目",
+      "meaningPlain": "Kayak… / berkesan… · Agak ke-…-an (warna, rasa) · Gampang… (pelupa, pemarah) — kasual",
+      "sceneCount": 3,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-008",
+      "grammar": "〜らしい",
+      "lokasi": "第一週・三日目",
+      "meaningPlain": "Katanya… / kabarnya… (dari sumber luar) · Khas… / layaknya… (sesuai jati diri)",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-009",
+      "grammar": "〜ようになる",
+      "lokasi": "第一週・四日目",
+      "meaningPlain": "Jadi (bisa)… / mulai (jadi)… — perubahan kemampuan atau kebiasaan secara bertahap",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-010",
+      "grammar": "〜ようにする",
+      "lokasi": "第一週・四日目",
+      "meaningPlain": "Mengusahakan… / berupaya agar… / membiasakan diri… (komitmen sadar)",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-012",
+      "grammar": "〜ように",
+      "senseTag": "Perumpamaan",
+      "lokasi": "第一週・五日目",
+      "meaningPlain": "Seperti yang… / sebagaimana… — merujuk informasi atau contoh yang sudah ada",
+      "sceneCount": 3,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-015",
+      "grammar": "〜ようと思う",
+      "lokasi": "第一週・六日目",
+      "meaningPlain": "Berniat… / rencananya mau… / kepikiran mau… — niat diri sendiri",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-sou-017",
+      "grammar": "〜ようとしない",
+      "lokasi": "第一週・六日目",
+      "meaningPlain": "Sama sekali nggak mau… / nggak ada usaha untuk… — menilai sikap orang lain",
+      "sceneCount": 3,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-018",
+      "grammar": "〜ばかり",
+      "senseTag": "Terus-menerus",
+      "lokasi": "第二週・一日目",
+      "meaningPlain": "…melulu / kerjanya cuma… terus — terlalu banyak / dominan, biasanya dengan nada mengeluh",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-019",
+      "grammar": "〜こそ",
+      "lokasi": "第二週・一日目",
+      "meaningPlain": "Justru…lah / inilah (yang benar-benar)… — menegaskan satu hal secara khusus, bukan yang lain",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-020",
+      "grammar": "〜だけしか〜ない",
+      "lokasi": "第二週・一日目",
+      "meaningPlain": "Cuma… doang / hanya… saja (nggak ada lagi) — menegaskan batas yang amat sedikit",
+      "sceneCount": 2,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-021",
+      "grammar": "〜さえ",
+      "lokasi": "第二週・一日目",
+      "meaningPlain": "Bahkan… (pun) · asalkan… — contoh paling ekstrem, atau satu-satunya syarat yang penting",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-022",
+      "grammar": "〜によると",
+      "lokasi": "第二週・二日目",
+      "meaningPlain": "Menurut… / berdasarkan… — menyebut sumber informasi dari pihak lain",
+      "sceneCount": 4,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-026",
+      "grammar": "〜の",
+      "lokasi": "第二週・三日目",
+      "meaningPlain": "(Aksi) …-nya / yang… — nominalisasi untuk kejadian konkret (dilihat, didengar, dialami)",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-027",
+      "grammar": "〜み",
+      "lokasi": "第二週・三日目",
+      "meaningPlain": "Rasa… / kesan… / sisi… — KB dari KS/KK untuk kualitas yang dirasakan (subjektif)",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-028",
+      "grammar": "〜さ",
+      "lokasi": "第二週・三日目",
+      "meaningPlain": "…-nya / tingkat, kadar — mengubah kata sifat jadi KB yang bisa diukur atau dinilai",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-029",
+      "grammar": "〜こと",
+      "lokasi": "第二週・三日目",
+      "meaningPlain": "Hal (tentang)… / fakta bahwa… — nominalisasi: mengubah kata/kalimat jadi KB abstrak",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-030",
+      "grammar": "〜ということ",
+      "lokasi": "第二週・四日目",
+      "meaningPlain": "Yang bernama… · fakta/kabar bahwa…, berarti… · yang namanya… — mendefinisikan, merangkum, menjelaskan hakikat",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-031",
+      "grammar": "〜といえば",
+      "lokasi": "第二週・五日目",
+      "meaningPlain": "Kalau ngomongin… / ngomong-ngomong soal… — mengangkat topik atau menyebut hal pertama yang terlintas",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-032",
+      "grammar": "〜というより",
+      "lokasi": "第二週・五日目",
+      "meaningPlain": "Daripada dibilang A, lebih tepatnya B / …atau lebih tepatnya… — mengoreksi supaya lebih pas",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-033",
+      "grammar": "〜と言っても",
+      "lokasi": "第二週・五日目",
+      "meaningPlain": "Walaupun dibilang… (kenyataannya nggak sehebat itu) — meluruskan ekspektasi lawan bicara",
+      "sceneCount": 4,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-034",
+      "grammar": "〜てくれと頼まれる",
+      "lokasi": "第二週・六日目",
+      "meaningPlain": "Diminta / disuruh: \"Tolong…\" — melaporkan permintaan orang lain dengan kutipan langsung",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-035",
+      "grammar": "〜ように言う",
+      "lokasi": "第二週・六日目",
+      "meaningPlain": "Menyuruh supaya… / meminta agar… — menyampaikan perintah atau permintaan secara tidak langsung",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-036",
+      "grammar": "〜てごらん",
+      "lokasi": "第二週・六日目",
+      "meaningPlain": "Coba deh… / cobalah… — dorongan halus untuk mencoba, dari yang lebih tua/senior ke yang lebih muda",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-037",
+      "grammar": "〜なと言われた",
+      "lokasi": "第二週・六日目",
+      "meaningPlain": "Dilarang: \"Jangan…!\" · disuruh: \"…!\" — melaporkan perintah/larangan keras dengan kutipan langsung",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-038",
+      "grammar": "どんなに〜ても",
+      "lokasi": "第三週・一日目",
+      "meaningPlain": "Seberapa pun… / sebesar apa pun… — tingkat/usaha apa pun tidak mengubah hasil",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-040",
+      "grammar": "〜ても",
+      "lokasi": "第三週・一日目",
+      "meaningPlain": "Meskipun… / walaupun… / biarpun… — hasil B tetap, tidak terpengaruh kondisi A",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-041",
+      "grammar": "〜にしては",
+      "lokasi": "第三週・二日目",
+      "meaningPlain": "Untuk ukuran… / padahal…, (tapi ternyata)… — kenyataan di luar dugaan dibanding standar umum",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-044",
+      "grammar": "〜にしても",
+      "lokasi": "第三週・二日目",
+      "meaningPlain": "Meskipun (memang)…, tetap saja… · baik A maupun B… — mengakui A, tapi B tetap berlaku",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-045",
+      "grammar": "〜たものだ",
+      "lokasi": "第三週・三日目",
+      "meaningPlain": "Dulu sering… / dulu biasa… — mengenang kebiasaan masa lalu dengan rasa rindu",
+      "sceneCount": 3,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-047",
+      "grammar": "〜つもりでした",
+      "lokasi": "第三週・三日目",
+      "meaningPlain": "Tadinya berniat… (tapi batal) · tadinya mengira sudah… (tapi ternyata tidak)",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-049",
+      "grammar": "〜たとたん",
+      "lokasi": "第三週・四日目",
+      "meaningPlain": "Begitu… / seketika setelah… langsung… — B mendadak terjadi tepat setelah A",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-051",
+      "grammar": "〜最中に",
+      "lokasi": "第三週・四日目",
+      "meaningPlain": "Tepat saat sedang… / di tengah-tengah… — B (gangguan) terjadi di puncak kegiatan A",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-052",
+      "grammar": "〜ついでに",
+      "lokasi": "第三週・四日目",
+      "meaningPlain": "Sekalian… / mumpung sedang… — memanfaatkan kegiatan utama A untuk sekalian melakukan B",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-053",
+      "grammar": "〜きり",
+      "lokasi": "第三週・五日目",
+      "meaningPlain": "Sejak… (tidak pernah lagi) · hanya / cuma… · terus dalam kondisi…",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-055",
+      "grammar": "〜っぱなし",
+      "lokasi": "第三週・五日目",
+      "meaningPlain": "Dibiarkan (begitu saja)… / terus-menerus… — kondisi akibat tindakan dibiarkan tanpa dibereskan",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-057",
+      "grammar": "〜ふりをする",
+      "lokasi": "第三週・六日目",
+      "meaningPlain": "Pura-pura… / berlagak seolah-olah… — sengaja menampilkan sikap palsu",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-060",
+      "grammar": "〜わりに",
+      "lokasi": "第四週・一日目",
+      "meaningPlain": "Meskipun… / untuk ukuran… — kenyataan B tidak sesuai standar/perkiraan dari A",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-061",
+      "grammar": "〜くせに",
+      "lokasi": "第四週・一日目",
+      "meaningPlain": "Padahal… (tapi kok…) / sok… — kontras A vs B dengan nada mencela, menyindir, kesal",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-064",
+      "grammar": "〜に代わり",
+      "lokasi": "第四週・二日目",
+      "meaningPlain": "Menggantikan… / mewakili… / atas nama… — mengambil alih peran, posisi, atau sistem (formal)",
+      "sceneCount": 2,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-072",
+      "grammar": "〜ことだ",
+      "lokasi": "第四週・四日目",
+      "meaningPlain": "Sebaiknya… / yang penting… / sebaiknya jangan… — nasihat / petuah umum",
+      "sceneCount": 4,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-073",
+      "grammar": "どんなに〜ことか",
+      "lokasi": "第四週・四日目",
+      "meaningPlain": "Betapa…-nya! / alangkah…! / entah sudah berapa kali…! — seruan emosi yang sangat kuat",
+      "sceneCount": 2,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-076",
+      "grammar": "〜たっけ",
+      "lokasi": "第四週・五日目",
+      "meaningPlain": "…apa ya? / …kan ya? — mengingat-ingat hal yang lupa, atau memastikan ingatan ke lawan bicara",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-078",
+      "grammar": "〜んだって",
+      "lokasi": "第四週・五日目",
+      "meaningPlain": "Katanya… / dengar-dengar… — menyampaikan kabar secara lisan kasual; nada naik = minta konfirmasi",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-079",
+      "grammar": "つまり",
+      "lokasi": "第四週・六日目",
+      "meaningPlain": "Artinya… / dengan kata lain… / singkatnya… / jadi… — merangkum atau menjelaskan ulang (A = B)",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-080",
+      "grammar": "そのため（に）",
+      "lokasi": "第四週・六日目",
+      "meaningPlain": "Oleh karena itu… / untuk tujuan itu… — konjungsi merujuk isi kalimat sebelumnya (sebab atau tujuan)",
+      "sceneCount": 4,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-081",
+      "grammar": "なぜなら",
+      "lokasi": "第四週・六日目",
+      "meaningPlain": "Alasannya adalah… / kalau ditanya kenapa, karena… — menjelaskan alasan pernyataan sebelumnya",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-082",
+      "grammar": "その結果",
+      "lokasi": "第四週・六日目",
+      "meaningPlain": "Akibatnya… / hasilnya… — B adalah hasil konkret dari proses/usaha/kejadian di A",
+      "sceneCount": 4,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-083",
+      "grammar": "〜ばかりか、〜も",
+      "lokasi": "第五週・一日目",
+      "meaningPlain": "Bukan hanya A, bahkan B juga… — akumulasi / peningkatan yang mengejutkan (sering negatif)",
+      "sceneCount": 4,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-085",
+      "grammar": "〜はもちろん、〜も",
+      "lokasi": "第五週・一日目",
+      "meaningPlain": "Tentu saja A, B pun… / jangankan A, B pun… — A sudah jelas, B yang lebih luas juga berlaku",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-087",
+      "grammar": "〜かけ・〜かける",
+      "lokasi": "第五週・二日目",
+      "meaningPlain": "Baru setengah… / belum selesai… · hampir… / baru mau… (lalu terhenti)",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-088",
+      "grammar": "〜上げる・〜上がる",
+      "lokasi": "第五週・二日目",
+      "meaningPlain": "Menyelesaikan sampai tuntas / jadi sempurna · menaikkan, ke atas (kata kerja majemuk)",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-089",
+      "grammar": "〜たて",
+      "lokasi": "第五週・二日目",
+      "meaningPlain": "Baru saja (selesai) di-… / masih fresh, panas-panasnya",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-091",
+      "grammar": "〜ばよかった",
+      "lokasi": "第五週・三日目",
+      "meaningPlain": "Seharusnya (dulu) aku… / andai saja waktu itu… — penyesalan atas hal yang sudah lewat",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-092",
+      "grammar": "〜といいなあ",
+      "lokasi": "第五週・三日目",
+      "meaningPlain": "Semoga saja… / andai saja… / alangkah baiknya kalau… — harapan untuk hal di luar kendali",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-093",
+      "grammar": "〜かなあ",
+      "lokasi": "第五週・三日目",
+      "meaningPlain": "Kira-kira… ya? / …nggak ya? — bertanya-tanya pada diri sendiri (monolog)",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-094",
+      "grammar": "〜ば・〜たら〜のに",
+      "lokasi": "第五週・三日目",
+      "meaningPlain": "Seandainya…, pasti… (sayangnya tidak) / padahal kalau…, kan… — pengandaian berlawanan fakta",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-095",
+      "grammar": "〜から〜にかけて",
+      "lokasi": "第五週・四日目",
+      "meaningPlain": "Dari… sampai (sekitar)… — rentang waktu / wilayah yang batasnya samar",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-097",
+      "grammar": "〜において",
+      "lokasi": "第五週・四日目",
+      "meaningPlain": "Di… / pada… / dalam (bidang)… — versi formal dari partikel で",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-098",
+      "grammar": "〜るまで",
+      "lokasi": "第五週・四日目",
+      "meaningPlain": "Sampai… / hingga… — tindakan/keadaan terus berlangsung sampai titik tertentu",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-099",
+      "grammar": "もしかすると〜かもしれない",
+      "lokasi": "第五週・五日目",
+      "meaningPlain": "Mungkin saja… / bisa jadi… / jangan-jangan… — dugaan dengan kepastian rendah (±30–50%)",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-100",
+      "grammar": "かならずしも〜とは限らない",
+      "lokasi": "第五週・五日目",
+      "meaningPlain": "Belum tentu… / tidak selalu… — pengecualian parsial terhadap anggapan umum",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-102",
+      "grammar": "まるで〜ようだ",
+      "lokasi": "第五週・五日目",
+      "meaningPlain": "Seolah-olah… / bagaikan… / persis seperti… · (まるで〜ない) sama sekali tidak…",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-103",
+      "grammar": "ですから",
+      "lokasi": "第五週・六日目",
+      "meaningPlain": "Oleh karena itu… / jadi… — konjungsi sebab-akibat (bentuk sopan だから)",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-104",
+      "grammar": "ところが",
+      "lokasi": "第五週・六日目",
+      "meaningPlain": "Namun ternyata… / tapi tak disangka… — kenyataan yang berlawanan dengan dugaan",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-105",
+      "grammar": "だけど",
+      "lokasi": "第五週・六日目",
+      "meaningPlain": "Tapi… / meskipun A, tetapi B — konjungsi kontras ragam percakapan",
+      "sceneCount": 4,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-106",
+      "grammar": "ところで",
+      "lokasi": "第五週・六日目",
+      "meaningPlain": "Ngomong-ngomong… / omong-omong… — beralih ke topik baru",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-107",
+      "grammar": "もし〜としても",
+      "lokasi": "第六週・一日目",
+      "meaningPlain": "Sekalipun… / bahkan seandainya… — diasumsikan terjadi pun, hasilnya tetap sama",
+      "sceneCount": 4,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-108",
+      "grammar": "もしも",
+      "lokasi": "第六週・一日目",
+      "meaningPlain": "Seandainya… / andaikan… — pengandaian yang lebih dramatis / khayalan daripada もし",
+      "sceneCount": 4,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-109",
+      "grammar": "もし〜たなら",
+      "lokasi": "第六週・一日目",
+      "meaningPlain": "Jika seandainya (sudah)… / kalau saja… — hipotesis atau pengandaian berlawanan kenyataan",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-111",
+      "grammar": "〜ことは〜が",
+      "lokasi": "第六週・二日目",
+      "meaningPlain": "Memang… sih, tapi… — mengakui sebagian, lalu langsung memberi kontras / kendala",
+      "sceneCount": 1,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-113",
+      "grammar": "〜ないことはない",
+      "lokasi": "第六週・二日目",
+      "meaningPlain": "Bukan berarti tidak… / sebenarnya bisa juga sih… — positif yang lemah / ragu (negatif ganda)",
+      "sceneCount": 4,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-114",
+      "grammar": "〜てはじめて",
+      "lokasi": "第六週・三日目",
+      "meaningPlain": "Baru (setelah)…, (akhirnya)… — kesadaran / pemahaman baru muncul setelah mengalami sesuatu",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-115",
+      "grammar": "Ｖるところだった",
+      "lokasi": "第六週・三日目",
+      "meaningPlain": "Hampir saja… / nyaris… — (biasanya hal buruk) sudah sangat dekat terjadi, tapi akhirnya TIDAK terjadi",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-117",
+      "grammar": "〜たところ",
+      "senseTag": "Hasil percobaan",
+      "lokasi": "第六週・三日目",
+      "meaningPlain": "Setelah (mencoba)…, ternyata… — hasil / penemuan yang didapat setelah melakukan sesuatu",
+      "sceneCount": 4,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-118",
+      "grammar": "〜わけにはいかない",
+      "lokasi": "第六週・四日目",
+      "meaningPlain": "Tidak bisa (begitu saja)… · mau tidak mau harus… — terhalang alasan moral / sosial / situasi, bukan kemampuan",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-122",
+      "grammar": "少しも・ちっとも〜ない",
+      "lokasi": "第六週・五日目",
+      "meaningPlain": "Sedikit pun tidak… / sama sekali tidak… — menekankan bahkan sedikit pun tidak ada",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-123",
+      "grammar": "決して〜ない",
+      "lokasi": "第六週・五日目",
+      "meaningPlain": "Tidak akan pernah… / jangan sekali-kali… / sungguh bukan… — penyangkalan sangat kuat (tekad, janji, larangan)",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-124",
+      "grammar": "まったく〜ない",
+      "lokasi": "第六週・五日目",
+      "meaningPlain": "Sama sekali tidak… / benar-benar tidak… — penyangkalan total, tingkat / jumlah NOL",
+      "sceneCount": 4,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-125",
+      "grammar": "めったに〜ない",
+      "lokasi": "第六週・五日目",
+      "meaningPlain": "Jarang sekali… / hampir tidak pernah… — frekuensi sangat rendah (bukan nol)",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-sou-126",
+      "grammar": "そのうえ",
+      "lokasi": "第六週・六日目",
+      "meaningPlain": "Ditambah lagi… / selain itu… / sudah begitu… — menumpuk hal searah supaya kesan A makin kuat",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-127",
+      "grammar": "それと・あと",
+      "lokasi": "第六週・六日目",
+      "meaningPlain": "Terus… / satu lagi… / oh iya, sama… — menambah item, permintaan, atau info yang baru teringat",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-sou-128",
+      "grammar": "それとも",
+      "lokasi": "第六週・六日目",
+      "meaningPlain": "Atau… / ataukah… — menawarkan pilihan dalam PERTANYAAN (A atau B?)",
+      "sceneCount": 5,
+      "exampleCount": 4
+    }
+  ],
+  "moriOnly": [
+    {
+      "id": "n3-mori-001",
+      "grammar": "〜ものだから",
+      "lokasi": "日本語の森",
+      "moriIdx": 2,
+      "meaningPlain": "Soalnya… / habisnya… — alasan pribadi & emosional, sering untuk membela diri",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-mori-002",
+      "grammar": "〜ため（に／だ）",
+      "lokasi": "日本語の森",
+      "moriIdx": 3,
+      "meaningPlain": "Untuk / demi… (tujuan) · karena… (alasan, formal)",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-003",
+      "grammar": "〜のだから",
+      "lokasi": "日本語の森",
+      "moriIdx": 4,
+      "meaningPlain": "Kan (sudah jelas)…, jadi… — alasan yang sudah diketahui, lalu menegur / mendesak",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-004",
+      "grammar": "〜をきっかけに",
+      "lokasi": "日本語の森",
+      "moriIdx": 5,
+      "meaningPlain": "Sejak / bermula dari… — peristiwa yang menjadi pemicu (titik awal) perubahan",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-005",
+      "grammar": "〜以来",
+      "lokasi": "日本語の森",
+      "moriIdx": 7,
+      "meaningPlain": "Sejak… (dan terus berlanjut sampai sekarang)",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-006",
+      "grammar": "お〜する／ご〜する",
+      "lokasi": "日本語の森",
+      "moriIdx": 11,
+      "meaningPlain": "Saya (dengan rendah hati) melakukan… — 謙譲語 untuk tindakan diri sendiri",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-mori-007",
+      "grammar": "お〜になる／ご〜になる",
+      "lokasi": "日本語の森",
+      "moriIdx": 12,
+      "meaningPlain": "(Beliau) melakukan… — 尊敬語 untuk tindakan orang yang dihormati",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-008",
+      "grammar": "お〜くださる／ご〜くださる",
+      "lokasi": "日本語の森",
+      "moriIdx": 13,
+      "meaningPlain": "(Beliau) berkenan melakukan… untuk kami — 尊敬語 + rasa terima kasih",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-009",
+      "grammar": "お〜いただく／ご〜いただく",
+      "lokasi": "日本語の森",
+      "moriIdx": 14,
+      "meaningPlain": "Mendapat kehormatan (beliau) melakukan… — 謙譲語 dari sudut pandang penerima",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-010",
+      "grammar": "お〜申し上げる／ご〜申し上げる",
+      "lokasi": "日本語の森",
+      "moriIdx": 15,
+      "meaningPlain": "Dengan hormat saya sampaikan… — keigo merendah paling formal untuk ucapan, salam, permohonan",
+      "sceneCount": 5,
+      "exampleCount": 2
+    },
+    {
+      "id": "n3-mori-011",
+      "grammar": "〜ございます",
+      "lokasi": "日本語の森",
+      "moriIdx": 16,
+      "meaningPlain": "Adalah… / ada… — bentuk sangat sopan dari です／あります",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-012",
+      "grammar": "〜ております",
+      "lokasi": "日本語の森",
+      "moriIdx": 17,
+      "meaningPlain": "Sedang… / dalam keadaan… — bentuk merendah dari 〜ています",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-013",
+      "grammar": "〜と申します",
+      "lokasi": "日本語の森",
+      "moriIdx": 18,
+      "meaningPlain": "Nama saya… — memperkenalkan diri dengan sopan & merendah",
+      "sceneCount": 4,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-mori-014",
+      "grammar": "お目にかかる",
+      "lokasi": "日本語の森",
+      "moriIdx": 19,
+      "meaningPlain": "Bertemu (dengan Anda/beliau) — 謙譲語 sangat sopan dari 会う",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-015",
+      "grammar": "〜つつ",
+      "lokasi": "日本語の森",
+      "moriIdx": 20,
+      "meaningPlain": "Sambil… (formal) · walaupun… (つつも, konflik batin)",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-016",
+      "grammar": "伺う",
+      "lokasi": "日本語の森",
+      "moriIdx": 21,
+      "meaningPlain": "Berkunjung / bertanya / mendengar — 謙譲語 dari 行く・訪ねる・聞く",
+      "sceneCount": 5,
+      "exampleCount": 5
+    },
+    {
+      "id": "n3-mori-017",
+      "grammar": "〜とともに",
+      "lokasi": "日本語の森",
+      "moriIdx": 22,
+      "meaningPlain": "Bersamaan / seiring dengan… · sekaligus (juga)…",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-018",
+      "grammar": "〜つつある",
+      "lokasi": "日本語の森",
+      "moriIdx": 23,
+      "meaningPlain": "Sedang (berangsur-angsur)… — perubahan bertahap yang sedang berlangsung",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-019",
+      "grammar": "〜にしたがって",
+      "lokasi": "日本語の森",
+      "moriIdx": 25,
+      "meaningPlain": "Seiring (dengan)… — A berubah → B ikut berubah bertahap",
+      "sceneCount": 0,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-020",
+      "grammar": "〜ばかりだ",
+      "lokasi": "日本語の森",
+      "moriIdx": 26,
+      "meaningPlain": "Makin lama makin… — terus berubah ke satu arah, biasanya memburuk",
+      "sceneCount": 3,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-021",
+      "grammar": "〜に基づいて",
+      "lokasi": "日本語の森",
+      "moriIdx": 29,
+      "meaningPlain": "Berdasarkan… — tindakan/hasil dengan dasar yang jelas (data, aturan, fakta, pengalaman)",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-022",
+      "grammar": "〜を中心に",
+      "lokasi": "日本語の森",
+      "moriIdx": 30,
+      "meaningPlain": "Berpusat pada… / terutama di kalangan… — inti / pusat suatu aktivitas atau fenomena",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-023",
+      "grammar": "〜という",
+      "lokasi": "日本語の森",
+      "moriIdx": 32,
+      "meaningPlain": "Yang bernama / yang disebut… — memperkenalkan nama atau istilah yang belum dikenal",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-024",
+      "grammar": "〜ながら（も）",
+      "lokasi": "日本語の森",
+      "moriIdx": 37,
+      "meaningPlain": "Meskipun… / walaupun… — kontras dua keadaan (bukan “sambil”)",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-025",
+      "grammar": "〜反面",
+      "lokasi": "日本語の森",
+      "moriIdx": 39,
+      "meaningPlain": "Di sisi lain… — dua sisi berlawanan (plus & minus) dari satu hal",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-026",
+      "grammar": "〜ようがない",
+      "lokasi": "日本語の森",
+      "moriIdx": 40,
+      "meaningPlain": "Tidak ada cara untuk… — mustahil dilakukan karena tidak ada jalan/metode",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-027",
+      "grammar": "〜がたい",
+      "lokasi": "日本語の森",
+      "moriIdx": 41,
+      "meaningPlain": "Sulit untuk… (secara emosional / moral) — hampir tidak bisa…",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-028",
+      "grammar": "〜だらけ",
+      "lokasi": "日本語の森",
+      "moriIdx": 46,
+      "meaningPlain": "Penuh (dengan)… — dipenuhi satu jenis hal, biasanya negatif",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-029",
+      "grammar": "〜やすい",
+      "lokasi": "日本語の森",
+      "moriIdx": 47,
+      "meaningPlain": "Mudah di-… / gampang… — mudah dilakukan atau mudah terjadi",
+      "sceneCount": 5,
+      "exampleCount": 4
+    },
+    {
+      "id": "n3-mori-030",
+      "grammar": "〜ずにはいられない",
+      "lokasi": "日本語の森",
+      "moriIdx": 49,
+      "meaningPlain": "Tidak bisa tidak… / tak tahan untuk tidak… — dorongan emosional yang tak tertahan",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-031",
+      "grammar": "〜てしかたがない",
+      "lokasi": "日本語の森",
+      "moriIdx": 53,
+      "meaningPlain": "…banget sampai tak tertahankan — emosi / kondisi sangat kuat",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-032",
+      "grammar": "〜に違いない",
+      "lokasi": "日本語の森",
+      "moriIdx": 54,
+      "meaningPlain": "Pasti… / tidak salah lagi… — keyakinan sangat kuat (dugaan)",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-033",
+      "grammar": "〜どころか",
+      "lokasi": "日本語の森",
+      "moriIdx": 56,
+      "meaningPlain": "Bukannya X, malah Y / jangankan X, Y pun tidak — kontras ekstrem dari ekspektasi",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-034",
+      "grammar": "〜そう①",
+      "lokasi": "日本語の森",
+      "moriIdx": 60,
+      "meaningPlain": "Kelihatannya… / tampak… — kesan visual dari apa yang terlihat",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-035",
+      "grammar": "〜そう②",
+      "lokasi": "日本語の森",
+      "moriIdx": 61,
+      "meaningPlain": "Hampir… / sepertinya sebentar lagi… — sesuatu nyaris terjadi",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-036",
+      "grammar": "〜だろう",
+      "lokasi": "日本語の森",
+      "moriIdx": 62,
+      "meaningPlain": "Mungkin… / barangkali… — dugaan yang masuk akal (tidak pasti)",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-037",
+      "grammar": "〜にあたって",
+      "lokasi": "日本語の森",
+      "moriIdx": 64,
+      "meaningPlain": "Dalam rangka / menjelang… — pada momen penting & resmi sebelum memulai sesuatu",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-038",
+      "grammar": "〜際（に）",
+      "lokasi": "日本語の森",
+      "moriIdx": 65,
+      "meaningPlain": "Saat / ketika… — とき versi formal (instruksi, aturan, dokumen)",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-039",
+      "grammar": "〜ところに",
+      "lokasi": "日本語の森",
+      "moriIdx": 66,
+      "meaningPlain": "Pas (sedang)…, tiba-tiba… — kejadian lain bertepatan dengan momen itu",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-040",
+      "grammar": "〜に先立って",
+      "lokasi": "日本語の森",
+      "moriIdx": 67,
+      "meaningPlain": "Sebelum (acara utama)… — persiapan / pendahuluan resmi",
+      "sceneCount": 3,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-041",
+      "grammar": "〜ばかり②",
+      "senseTag": "Baru saja",
+      "lokasi": "日本語の森",
+      "moriIdx": 68,
+      "meaningPlain": "Baru saja… — tindakan baru terjadi, kondisinya masih “fresh”",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-042",
+      "grammar": "〜たところ",
+      "senseTag": "Baru saja",
+      "lokasi": "日本語の森",
+      "moriIdx": 69,
+      "meaningPlain": "Baru saja (selesai)… — tepat setelah tindakan selesai",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-043",
+      "grammar": "〜おきに",
+      "lokasi": "日本語の森",
+      "moriIdx": 71,
+      "meaningPlain": "Setiap… sekali / selang… — pengulangan dengan interval tetap",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-044",
+      "grammar": "〜ごとに",
+      "lokasi": "日本語の森",
+      "moriIdx": 72,
+      "meaningPlain": "Setiap… / per… — pengulangan teratur per unit (waktu, jumlah, kelompok)",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-045",
+      "grammar": "〜間（あいだ）",
+      "lokasi": "日本語の森",
+      "moriIdx": 73,
+      "meaningPlain": "Selama… — sesuatu berlangsung sepanjang periode tertentu",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-046",
+      "grammar": "〜次第（しだい）",
+      "lokasi": "日本語の森",
+      "moriIdx": 77,
+      "meaningPlain": "Segera setelah… / begitu… — aksi berikutnya langsung dilakukan (formal)",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-047",
+      "grammar": "〜てからでないと",
+      "lokasi": "日本語の森",
+      "moriIdx": 79,
+      "meaningPlain": "Kalau belum…, (tidak bisa)… — A harus dilakukan dulu, baru B bisa",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-048",
+      "grammar": "〜には（目的）",
+      "lokasi": "日本語の森",
+      "moriIdx": 82,
+      "meaningPlain": "Untuk (bisa)… — syarat yang harus dipenuhi demi suatu tujuan",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-049",
+      "grammar": "〜ほかない",
+      "lokasi": "日本語の森",
+      "moriIdx": 84,
+      "meaningPlain": "Tidak ada cara lain selain… — versi formal & tegas dari しかない",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-050",
+      "grammar": "〜なおす",
+      "lokasi": "日本語の森",
+      "moriIdx": 86,
+      "meaningPlain": "…ulang / …kembali — mengulang dari awal untuk memperbaiki hasil",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-051",
+      "grammar": "〜始める",
+      "lokasi": "日本語の森",
+      "moriIdx": 87,
+      "meaningPlain": "Mulai… — awal suatu tindakan/proses yang lalu berlanjut",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-052",
+      "grammar": "〜ばかりでなく",
+      "lokasi": "日本語の森",
+      "moriIdx": 94,
+      "meaningPlain": "Tidak hanya…, tetapi juga… — menambahkan hal lain yang setara (formal)",
+      "sceneCount": 4,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-053",
+      "grammar": "〜とか〜とか",
+      "lokasi": "日本語の森",
+      "moriIdx": 95,
+      "meaningPlain": "…atau…, …gitu — menyebut beberapa contoh (daftar tidak lengkap, santai)",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-054",
+      "grammar": "〜はもとより",
+      "lokasi": "日本語の森",
+      "moriIdx": 96,
+      "meaningPlain": "…sudah pasti, … pun juga — bukan hanya A, B pun (formal)",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-055",
+      "grammar": "〜だけでなく",
+      "lokasi": "日本語の森",
+      "moriIdx": 97,
+      "meaningPlain": "Tidak hanya…, tetapi juga… — menambahkan informasi lain",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-056",
+      "grammar": "〜そうだ③",
+      "lokasi": "日本語の森",
+      "moriIdx": 99,
+      "meaningPlain": "Katanya… / kabarnya… — menyampaikan info yang didengar dari orang lain",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-057",
+      "grammar": "〜られる（自発）",
+      "lokasi": "日本語の森",
+      "moriIdx": 102,
+      "meaningPlain": "Terasa… / teringat… (dengan sendirinya) — perasaan/kesan yang muncul spontan",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-058",
+      "grammar": "〜だけ",
+      "lokasi": "日本語の森",
+      "moriIdx": 103,
+      "meaningPlain": "Sebanyak / semampu… — sampai batas maksimal (kemampuan, jumlah)",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-059",
+      "grammar": "〜ことがある",
+      "lokasi": "日本語の森",
+      "moriIdx": 104,
+      "meaningPlain": "Kadang-kadang… (る／ない + ことがある) · pernah… (た + ことがある)",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-060",
+      "grammar": "つい〜てしまう",
+      "lokasi": "日本語の森",
+      "moriIdx": 105,
+      "meaningPlain": "Tanpa sadar / kebablasan… — terlanjur melakukan (sedikit menyesal)",
+      "sceneCount": 5,
+      "exampleCount": 3
+    },
+    {
+      "id": "n3-mori-061",
+      "grammar": "なんて〜だろう",
+      "lokasi": "日本語の森",
+      "moriIdx": 108,
+      "meaningPlain": "Betapa…! — ungkapan kekaguman / emosi kuat",
+      "sceneCount": 5,
+      "exampleCount": 3
+    }
+  ]
+}
